@@ -1,0 +1,26 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "cohere>=7.3.2",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-ollama",
+    "langchain-openai>=1.8.5",
+    "langchainhub>=0.1.21",
+    "pytube>=15.0.0",
+    "ragatouille>=0.0.9.post2",
+    "tiktoken>=0.14.0",
+    "youtube-transcript-api>=1.2.5",
+]
+
+[project.scripts]
+rag = "rag:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
